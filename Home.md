@@ -5,3 +5,9 @@ Our vision is to build a website that users can buy tickets from to events. We p
 
 #  Use Cases
 See [use case wiki page](https://github.com/CSCI-360-2022/Team-1/wiki/Use-Cases-(Casual))
+
+# Domain Model
+See [domain model wiki page](https://github.com/CSCI-360-2022/Team-1/wiki/Domain-Model)
+
+# Glossary
+See [glossary wiki page](https://github.com/CSCI-360-2022/Team-1/wiki/Glossary)
