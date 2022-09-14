@@ -1,1 +1,11 @@
-There is nothing here yet. There will be something here at some point so check back soon.
+| Term                          | Definitions and Information                                                                                                                 | Format | Validation Rules | Aliases |
+|-------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|--------|------------------|---------|
+| Event                         | The actual thing that is happening whether it be athletic games, theater performances, and etc.                                             |        |                  |         |
+| Event ID                      | Numeric code that is associated with each specific event                                                                                    |        |                  |         |
+| Inventory                     | A complete list of the amount of tickets available for each event                                                                           |        |                  |         |
+| Password                      | String of characters, paired with the username, that allows access into the account of the user                                             |        |                  |         |
+| Payment Authorization         | Validation by an external payment authorization service that they will make or guarantee the payment to the seller                          |        |                  |         |
+| Payment Authorization Request | Elements electronically sent to an authorization service. These elements include: Event ID, customer account number, amount, and timestamp. |        |                  |         |
+| Receipt                       | A documentation (electronically or paper-format) that shows proof of payment and what was purchased.                                        |        |                  |         |
+| Seat Map                      | Graphical representation of the available seats at each particular event.                                                                   |        |                  |         |
+| Username                      | Identification used by the user to access the online ticketing system                                                                       |        |                  |         |
