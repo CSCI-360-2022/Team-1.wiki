@@ -10,47 +10,50 @@ User goal
 Customer interested in the purchase of tickets
 
 ## Stakeholders and Interests
-### Customers: 
+### Customers
 Wants to be able to find the specific events that they are interested in attending in the future in order to purchase tickets.
-### Event organizers: 
+### Event organizers
 They are invested in the amount of sales that the tickets achieve and so wish for customers to easily find their events and for this process to be accurate, fast and reliable.
-### Event contributors: 
+### Event contributors
 Similar to event organizers, event contributors are invested in how well the tickets for the event sell. This means they also wish for the search process to be as fast, accurate and reliable as possible.
-### Company: 
+### Company
 The company is invested in having as little friction on the search process as possible in order to further encourage potential customers to be able to find as many events they would be interested in and to make as many ticket purchases as possible.
 
-Preconditions: User is logged in and authenticated.
+## Preconditions
+User is logged in and authenticated.
 
-Success Guarantee: A list of events will be loaded that can be further explored. If the exact event does not exist, similar events in the area and time will be displayed. 
+## Success Guarantee
+A list of events will be loaded that can be further explored. If the exact event does not exist, similar events in the area and time will be displayed. 
 
-Main Success Scenario:
-An actor is able to type into a search bar
-An actor types into a search bar the event they are looking for.
-The system looks up the search result in the event database
-The system returns to the actor a list of results sorted by relevance
-The actor can click on any of the results
-Once a result is clicked, the details of that event is queried to the event database
-The event details are listed to the user
-Extensions:
+## Main Success Scenario
+1. An actor is able to type into a search bar
+2. An actor types into a search bar the event they are looking for.
+3. The system looks up the search result in the event database
+4. The system returns to the actor a list of results sorted by relevance
+5. The actor can click on any of the results
+6. Once a result is clicked, the details of that event is queried to the event database
+7. The event details are listed to the user
+## Extensions
 3a. If there is an error retrieving event data, skip that event
 4a. If the actor’s search term matches an event’s title exactly, the actor is instantly taken to that event's details mentioned in step 6.
 4b. If there are no relevant results, a message is displayed stating that there are no results that match the actors’s search criteria and the actor must start again from step 2.
 6a. If there is an error retrieving event data, tell the user that there was an error retrieving event data, and request them to try again.
-Special Requirements:
-Internet so connection between software, databases, user, and etc. may be established
-A device to use the web application on
-Web browser that may access the web application
-We want similar results to be displayed if the exact event is not found and/or does not exist
-Users are able to see results based on dates, venues, and times; not just from the exact name of the actual event. 
+## Special Requirements
+* Internet so connection between software, databases, user, and etc. may be established
+* A device to use the web application on
+* Web browser that may access the web application
+* We want similar results to be displayed if the exact event is not found and/or does not exist
+* Users are able to see results based on dates, venues, and times; not just from the exact name of the actual event. 
 
-Technology and Data Variations List:
- 	2a. Event identifiers include name, unique ID, date, and venue. 
+## Technology and Data Variations List
+2a. Event identifiers include name, unique ID, date, and venue. 
 
-Frequency of Occurrence: continuous or near continuous.
+## Frequency of Occurrence
+Continuous or near continuous.
 
-Open issues: 
-Spelling mistakes from the actor
-Duplicate event names 
+## Open issues
+* Spelling mistakes from the actor
+* Duplicate event names 
 
 
 
