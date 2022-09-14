@@ -1,15 +1,15 @@
 # Search For Events
 
-## Scope: 
+## Scope 
 Secure Ticketing System
 
-## Level: 
+## Level
 User goal
 
-## Primary Actor: 
+## Primary Actor
 Customer interested in the purchase of tickets
 
-## Stakeholders and Interests:
+## Stakeholders and Interests
 ### Customers: 
 Wants to be able to find the specific events that they are interested in attending in the future in order to purchase tickets.
 ### Event organizers: 
