@@ -1,11 +1,111 @@
-# Case 1: Search for Events
-Main Success Scenario: A user can type into a search bar the event they are looking for. If the event is found the user is instantly taken to that event's details, otherwise, the user is taken to a list of search results with related events
+# Search For Events
 
-Alternate Scenario: The user's event is not found in the system and no other events seem relevant. Display a message stating that no event is found with a button redirecting the user to the search page or home page
+## Scope: 
+Secure Ticketing System
 
-# Case 2: Purchasing a Ticket
-Main Success Scenario: The user once on an event page can select the option to purchase a ticket. [If time allows, the user then will be able to select a seat] The user is then taken to a payment processing page where they are asked to enter in their payment details. Once the user enters in their payment information, the user will be taken to a success screen and an email will be sent to the user with a receipt. [If time allows, the user will be able to select a button on the success page to add the event to their google calendar]. [If time allows The email will also contain any additional info needed for the event such as seat location or a qr/bar code to scan to get in.]
+## Level: 
+User goal
 
-Alternate Scenario: No seats are available. The user will be unable to purchase a ticket, and the purchase button will be grayed out.
+## Primary Actor: 
+Customer interested in the purchase of tickets
 
-Alternate Scenario: The user's payment details are wrong. The user will be given an error message notifying them that something has gone wrong with payment, and allows them to re-enter the payment details
+## Stakeholders and Interests:
+### Customers: 
+Wants to be able to find the specific events that they are interested in attending in the future in order to purchase tickets.
+### Event organizers: 
+They are invested in the amount of sales that the tickets achieve and so wish for customers to easily find their events and for this process to be accurate, fast and reliable.
+### Event contributors: 
+Similar to event organizers, event contributors are invested in how well the tickets for the event sell. This means they also wish for the search process to be as fast, accurate and reliable as possible.
+### Company: 
+The company is invested in having as little friction on the search process as possible in order to further encourage potential customers to be able to find as many events they would be interested in and to make as many ticket purchases as possible.
+
+Preconditions: User is logged in and authenticated.
+
+Success Guarantee: A list of events will be loaded that can be further explored. If the exact event does not exist, similar events in the area and time will be displayed. 
+
+Main Success Scenario:
+An actor is able to type into a search bar
+An actor types into a search bar the event they are looking for.
+The system looks up the search result in the event database
+The system returns to the actor a list of results sorted by relevance
+The actor can click on any of the results
+Once a result is clicked, the details of that event is queried to the event database
+The event details are listed to the user
+Extensions:
+3a. If there is an error retrieving event data, skip that event
+4a. If the actor’s search term matches an event’s title exactly, the actor is instantly taken to that event's details mentioned in step 6.
+4b. If there are no relevant results, a message is displayed stating that there are no results that match the actors’s search criteria and the actor must start again from step 2.
+6a. If there is an error retrieving event data, tell the user that there was an error retrieving event data, and request them to try again.
+Special Requirements:
+Internet so connection between software, databases, user, and etc. may be established
+A device to use the web application on
+Web browser that may access the web application
+We want similar results to be displayed if the exact event is not found and/or does not exist
+Users are able to see results based on dates, venues, and times; not just from the exact name of the actual event. 
+
+Technology and Data Variations List:
+ 	2a. Event identifiers include name, unique ID, date, and venue. 
+
+Frequency of Occurrence: continuous or near continuous.
+
+Open issues: 
+Spelling mistakes from the actor
+Duplicate event names 
+
+
+
+Use Case Name: Purchasing a Ticket
+
+Scope: Secure Ticketing System
+
+Level: User Goal
+
+Primary Actor: Customer interested in purchasing tickets
+
+Stakeholders and Interests:
+Customer: wants to purchase a ticket in the most convenient way as possible while entering as little information as needed. The user also wants the purchase to be as secure as possible as it is their personal information at stake.
+Event organizers: organizers care about how many tickets they are able to sell on the site therefore they want each customer to have as little friction as possible because any amount of added friction will decrease the amount of sales they will get.
+Event contributors: contributors often earn a percentage of the revenue earned from the sales of the tickets as compensation for their appearance at the event. This means that they are also interested in the sale of tickets to have as little friction as they possibly can because this will increase the amount of sales they will make. 
+Payment processors: processors want each transaction to be formatted correctly so that each transaction can be authorized.
+Venue owners: venue owners are another party that directly profits off of the sale of tickets and so also have a vested interest in having each ticket transaction to be carried out as effortlessly and efficiently as possible.
+
+Preconditions: User is logged in and has selected an event (that has ticket inventory) they would like to purchase a ticket for
+
+Success Guarantee: The sale will be completed with an email confirmation sent to the actor. The actual ticket would have been purchased and removed from available inventory so no one else may purchase the same ticket as the user. Payment authorization approvals are recorded. 
+
+Main Success Case:
+The user once on an event information page can select the option to purchase a ticket.
+[If time allows] the database is queried for available seats
+[If time allows] the user then will be able to select a seat
+The user is then taken to a payment processing page where they are asked to enter in their payment details.
+Once the user enters in their payment information, a verification process is conducted to make sure that the payment is legitimate
+After the verification is completed, the transaction occurs
+After the transaction, the user will be taken to a success screen
+The database will be updated with the new number of available seats/disable the seat purchased
+An email will be sent to the user with a receipt. [If time allows] The email will also contain any additional info needed for the event such as seat location or a qr/barcode to scan to get in.
+[If time allows] The user will be able to select a button on the success page to add the event to their google calendar.
+Extensions:
+*a. If a database query fails, cancel the purchase process, notify the actor, and return the actor to the purchase screen
+1a. If no seats are available, the purchase button will be grayed out and a purchase can not be completed
+5a. If the payment verification fails, the user is prompted to re-enter payment details
+6a. If at any point the user exits the webpage while a transaction is occurring, cancel the transaction
+8a. If the database update fails, retry the operation
+10a. A calendar event will be provided to the user to add to the calendar.
+Special Requirements: 
+Separation of website and transaction location for optimal security
+Authorization response within 30 seconds 90% of the time
+Option to cancel transaction if there is a failure in the payment process
+Ability to refund users if failure of system and card is charged incorrectly
+Payment approval process to ensure that the funds do exist prior to updating inventory
+
+Technology and Data Variations List (Varying I/O methods and data formats):
+	2. [If time allows] user interface that displays a map of available seats from which a selection can be made. 
+	4. Credit card information is entered manually by user
+	5. The verification process will work in cooperation with applicable banking systems
+	9. Credit payment signature captured on digital receipt
+	
+Frequency of Occurrence: Only once the purchase of a ticket has been made. 
+
+Open Issues:
+What to do when the database update option fails?
+Which system do we use to ensure there are sufficient funds?
