@@ -4,6 +4,8 @@
 | Event ID                      | Numeric code that is associated with each specific event                                                                                    |        |                  |         |
 | Inventory                     | A complete list of the amount of tickets available for each event                                                                           |        |                  |         |
 | Password                      | String of characters, paired with the username, that allows access into the account of the user                                             |        |                  |         |
+| Password Hash                       | string of digits calculated with the users passwords with a one way operation and is the actual credential saved in the system 
+                                                                    |        |                  |         |
 | User ID                             | unique sequence of digits that is specific to each user. assigned at account creation and does not ever change                                                                        |        |                  |         |
 | Payment Authorization         | Validation by an external payment authorization service that they will make or guarantee the payment to the seller                          |        |                  |         |
 | Payment Authorization Request | Elements electronically sent to an authorization service. These elements include: Event ID, customer account number, amount, and timestamp. |        |                  |         |
