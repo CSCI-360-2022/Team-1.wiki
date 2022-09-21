@@ -1,7 +1,5 @@
 # Operation Contracts
 
----
-
 ## Contract CO1: Request Ticket
 
 | Operation        | requestTicket(id : integer)                                                                                                                                                                             |
