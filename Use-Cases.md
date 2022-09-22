@@ -131,3 +131,58 @@ Only once the purchase of a ticket has been made.
 ## Open Issues
 What to do when the database update option fails?
 Which system do we use to ensure there are sufficient funds?
+
+# Logging In
+## Scope 
+Secure Ticketing System
+## Level
+User goal
+## Primary Actor
+Customer Interested in the Purchase of Tickets
+## Stakeholders and Interests
+### Customers
+Users must be authenticated and authorized in order to be able to access the
+system so that they can purchase and search for tickets.
+### Event Organizers
+In order to list and sell tickets on the system, Event Organizers must
+have an account and log in prior to taking any actions surrounding the listing of an event.
+### Event Contributors
+Similar to event organizers, event contributors are invested in how
+well the tickets for the event sell. This means they also must need to log in and hold an
+authorized account with the system.
+### Company
+The company is invested in having as little friction (but maximum safety) on
+the log-in process as possible so that potential customers can login quickly and securely
+to make the purchase of tickets extremely efficient.
+## Preconditions
+User is connected to the internet and has access to a search engine.
+## Success Guarantee
+The user is able to login securely and quickly.
+## Main Success Scenario
+1. The user enters our website name
+2. The user selects the option to login
+3. The user is prompted to enter their username and password
+4. The system cross references the username to see if that is the correct password associated
+with the account
+5. The user is then logged into the system and may search, purchase, or list event tickets.
+## Extensions
+4a. If the username and password matchup, the user enters the system
+4b. If the username and password do not match, the user is notified that the username and/or
+password is incorrect and will then have the option to try again, or go to a page where they can
+reset their password.
+## Special Requirements
+* Internet- allows connection between software, databases, user, and etc. to be established.
+* A device that can access the internet
+* A web browser on the device
+* Proper error messages to be displayed if the user makes a mistake
+* It is as simple as possible
+## Technology and Data Variations List
+2a. Each username must be unique
+2a. The password of each account must follow the specific password guidelines
+## Frequency of Occurrence
+Each time the user wishes to access the system from an recognized
+device or after logging out.
+## Open Issues
+* Spelling Mistakes
+* Forgotten Passwords
+* Username creation
