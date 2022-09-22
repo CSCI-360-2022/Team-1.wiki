@@ -167,6 +167,7 @@ with the account
 5. The user is then logged into the system and may search, purchase, or list event tickets.
 ## Extensions
 4a. If the username and password matchup, the user enters the system
+
 4b. If the username and password do not match, the user is notified that the username and/or
 password is incorrect and will then have the option to try again, or go to a page where they can
 reset their password.
@@ -178,6 +179,7 @@ reset their password.
 * It is as simple as possible
 ## Technology and Data Variations List
 2a. Each username must be unique
+
 2a. The password of each account must follow the specific password guidelines
 ## Frequency of Occurrence
 Each time the user wishes to access the system from an recognized
