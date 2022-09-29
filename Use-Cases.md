@@ -188,3 +188,59 @@ device or after logging out.
 * Spelling Mistakes
 * Forgotten Passwords
 * Username creation
+
+# Creating an Account
+## Scope
+Secure Ticketing System
+## Level
+User goal
+## Primary Actor
+Customer Interested in the Purchase of Tickets
+## Stakeholders and Interests 
+### Customers
+Users must be authenticated and authorized in order to be able to access the system so that they can purchase and search for tickets. 
+### Event Organizers
+In order to list and sell tickets on the system, Event Organizers must have an account and log in prior to taking any actions surrounding the listing of an event. 
+### Event Contributors
+Similar to event organizers, event contributors are invested in how well the tickets for the event sell. This means they also must need to log in and hold an authorized account with the system. 
+### Company
+The company is invested in having as little friction (but maximum safety) on the log-in process as possible so that potential customers can login quickly and securely to make the purchase of tickets extremely efficient. 
+
+## Preconditions
+User is connected to the internet and has access to a search engine. 
+
+## Success Guarantee
+The user is able to login securely and quickly.
+
+## Main Success Scenario
+1. The user enters our website name
+2. The user selects the option to create an account
+3. The user is prompted to enter a username, password, and email address to be associated with the account
+4. The system checks to see if there already exists a user with the username provided
+5. The system checks the password to see if it is 15 characters and includes a lower case letter, upper case letter, number, and special character
+6. The new user is added to the user database
+7. The user is then logged into the system and may search, purchase, or list event tickets.
+## Extensions
+4a. If there already exists a user with that username, the user is given an error message stating that the username is already taken
+
+5a. If the password doesn’t match the requirements, the user is given an error message stating that the password does not meet requirements
+
+6a. If the database can not be connected to, provide an error message stating to please try again later
+
+## Special Requirements
+* Internet- allows connection between software, databases, user, and etc. to be established. 
+* A device that can access the internet
+* A web browser on the device
+* Proper error messages to be displayed if the user makes a mistake
+* It is as simple as possible
+
+## Technology and Data Variations List
+3a. Each username must be unique
+
+3b. The password of each account must follow the specific password guidelines
+
+## Frequency of Occurrence
+Once, when the user first uses the website
+
+## Open Issues
+* Database access
