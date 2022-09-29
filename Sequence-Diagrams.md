@@ -1,8 +1,8 @@
 # Create User
-![image](https://user-images.githubusercontent.com/15746149/193033613-6bccbc76-37a8-44ea-8ed2-571ba27b0115.png)
+![image](https://user-images.githubusercontent.com/15746149/193104374-050b6d08-4409-472c-81d8-b98664aefee0.png)
 # Log In
-![LogInSequenceDiagram](https://github.com/CSCI-360-2022/Team-1/blob/Brooke'sBranch/TP%20D2/Logging%20In%20Sequence%20Diagram.png?raw=true)
+![image](https://user-images.githubusercontent.com/15746149/193104467-c37390c8-5043-4ce3-bca5-7360daf52ad1.png)
 # Search for Event
-![SearchSequenceDiagram](https://github.com/CSCI-360-2022/Team-1/blob/Brooke'sBranch/TP%20D2/Search%20Sequence%20Diagram.png?raw=true)
+![image](https://user-images.githubusercontent.com/15746149/193104525-8e520d18-b256-4b2c-9f5a-16f33e9421e7.png)
 # Purchase Ticket
-![PurchaseSequenceDiagram](https://github.com/CSCI-360-2022/Team-1/blob/Brooke'sBranch/TP%20D2/Purchase%20Sequence%20Diagram.png?raw=true)
+![image](https://user-images.githubusercontent.com/15746149/193104588-72675d89-c4aa-472d-b1d6-cdc2c61c8f89.png)
