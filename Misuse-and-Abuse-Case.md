@@ -47,11 +47,11 @@ Special Requirement: The option to purchase the ticket has to be present (So, th
 ### Frequency of Occurrence
 Hopefully never. 
 ## Operation: confirmPurchase(id)
-## Cross Reference
+### Cross Reference
 Misuse Case- Accidental Purchase of a Ticket
-## Preconditions
+### Preconditions
 User must have already selected to purchase a ticket for some event 
-## Post-Conditions: 
+### Post-Conditions: 
 * A confirmation option is sent to the UI of the user 
 *  The user selects whether or not they confirm the purchase of their ticket 
 **  If Yes: purchase(id) 
