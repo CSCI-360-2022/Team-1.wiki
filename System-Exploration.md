@@ -34,4 +34,4 @@ The PaymentInfo object is responsible for knowing a card number, expiration date
 ### What the object does
 The PaymentInfo object is responsible for getting and setting the things it knows
 
-![](https://github.com/CSCI-360-2022/Team-1/blob/Brooke'sBranch/TP%20D4%20Revision/ExampleSequenceDiagrams.pdf)
+[Sequence Diagrams](https://github.com/CSCI-360-2022/Team-1/blob/Brooke'sBranch/TP%20D4%20Revision/ExampleSequenceDiagrams.pdf)
