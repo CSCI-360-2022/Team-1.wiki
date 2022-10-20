@@ -1,12 +1,37 @@
-# System 
-Deals with fetching events from DB, returning information back to the user, changing webpages, creating and managing users, sending receipts, and creating payment info objects. Contains a PaymentSystem object for dealing with payments and creating receipt objects. System also is our go-between between the UI and backend. For example: A person clicks the create account button on the GUI. System changes the page to a registration page. The person enters the relevant info to create an account and hits the create account button. The system then calls its createUser method which creates a new user and adds it to a DB. The system then changes the webpage back to the home screen (or to a webpage containing user info if we have time).
+# System
+### What the object knows
+The System object is responsible for having a PaymentSystem object
+### What the object does
+The System object is responsible for requesting events from the database, searching for events based off of a search term, collecting data on what the user clicks on, changing the webpage, logging a user in, creating a new user, creating payment information, and emailing receipts.
+
 # PaymentSystem
-Manages verification of payment and receipt creation. For example, the System passes to the payment system payment info. The payment system verifies that it is valid and returns true back to the System. System then asks the payment system to create a receipt using the payment info, user, and event. The payment then returns a receipt object that the System can then send to an email address.
+### What the object knows
+The PaymentSystem object is not responsible for knowing anything
+### What the object does
+The PaymentSystem object is responsible for checking if a payment is valid, conducting transactions, and creating receipts
+
 # Event
-A basic storage object for data associated with events. Data includes id, name, date, an image, description, price, seats left, and tags.
+### What the object knows
+The Event object is responsible for knowing its id, name, date, image, description, price, remaining seats, and any tags the event has
+### What the object does
+The Event object is responsible for getting and setting the things it knows
+
 # User
-A basic storage object for data associated with users. Data includes username, password hash, email, user id, and a history of events viewed.
+### What the object knows
+The User object is responsible for knowing a user's email, username, id, hashed password, and search history
+### What the object does
+The User object is responsible for getting and setting the things it knows
+
 # Receipt
-An object containing all the data in a receipt. Data includes total amount paid, the event bought, the user who bought the ticket, date of purchase, and a transaction id. Receipt objects, using this data, can build a receipt. The process of building a receipt involves taking all the data above and turning it into a single string. System would call this build method on the receipts before creating an email response.
+### What the object knows
+The Receipt object knows the payment total, the event id, the customer id, the date, and a transaction id
+### What the object does
+The Receipt object is responsible for getting and setting the things it knows as well as building a receipt string
+
 # PaymentInfo
-A basic storage object containing all the data necessary for completing a purchase. Data includes, card number, expiration date, cvv, zip code and any other info not included here needed to complete a purchase.
+### What the object knows
+The PaymentInfo object is responsible for knowing a card number, expiration date, cvv, zip code, total cost, and any other info needed to carry out a transaction
+### What the object does
+The PaymentInfo object is responsible for getting and setting the things it knows
+
+![](https://github.com/CSCI-360-2022/Team-1/blob/Brooke'sBranch/TP%20D4%20Revision/ExampleSequenceDiagrams.pdf)
