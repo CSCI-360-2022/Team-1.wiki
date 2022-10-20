@@ -5,4 +5,4 @@
 # Search for Event
 ![image](https://user-images.githubusercontent.com/15746149/193104525-8e520d18-b256-4b2c-9f5a-16f33e9421e7.png)
 # Purchase Ticket
-![image](https://user-images.githubusercontent.com/15746149/193104588-72675d89-c4aa-472d-b1d6-cdc2c61c8f89.png)
+![image](https://github.com/CSCI-360-2022/Team-1/blob/Brooke'sBranch/TP%20D5/purchase%20Ticket%20system.drawio%20(2).png?raw=true)
