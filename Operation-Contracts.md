@@ -85,3 +85,10 @@
 | Cross Reference | Use Cases: Creating an Account                                                   |
 | Preconditions   | The user has entered in the required data for creating an account in a UI window |
 | Postconditions  | A new user is added to the database                                              |
+
+## Contract C013: Check Demand
+| Operation | checkDemand(id : int) |
+|---|---|
+| Cross Reference | Abuse case: purchasing all or most of a tickets stock |
+| Preconditions | Ticket must be purchasable |
+|Post conditions | The ticket is checked if its a high seller or if its brand new and if it is the user is unable to purchase requested amount. If neither is true the requested amount is deemed fine to purchase and the user is not aware that the procedure even occurred |
