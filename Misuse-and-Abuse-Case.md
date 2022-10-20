@@ -18,7 +18,8 @@ After attempting to purchase tickets in a large quantity, especially towards the
 ### Extensions
 The user is buying many tickets for a large group of people
 ### Special Requirements
-Tickets have to be available, recently purchasable, and in demand Operation: checkDemand(id)
+Tickets have to be available, recently purchasable, and in demand 
+## Operation: checkDemand(id)
 ### Cross Reference
 Abuse case: purchasing all or most of a tickets stock
 ### Preconditions
