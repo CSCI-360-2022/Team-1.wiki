@@ -17,18 +17,18 @@
 | Postconditions   | A payment info object was created that stores the parameters above                                 |
 
 ## Contract CO3: Search for Event
-| Operation       | search(searchTerm : String, preferences : Preferences)                                                                                |
-|-----------------|---------------------------------------------------------------------------------------------------------------------------------------|
-| Cross Reference | Use Cases: Searching for Events                                                                                                       |
-| Preconditions   | User typed a term into the search bar and optionally selected preferences on what they want to see included in the search results     |
-| Postconditions  | Search results are returned to the user and are displayed in some sort of UI where they can select an event to view it in more detail |
+| Operation       | search(searchTerm : String, preferences : Preferences)                                                                            |
+|-----------------|-----------------------------------------------------------------------------------------------------------------------------------|
+| Cross Reference | Use Cases: Searching for Events                                                                                                   |
+| Preconditions   | User typed a term into the search bar and optionally selected preferences on what they want to see included in the search results |
+| Postconditions  | Events that match the search parameters were fetched from the database. They were then stored int a list which was returned.      |
 
 ## Contract CO4: Collect User Data
-| Operation       | dataCollection(userData : Event)                                                                                                                                                         |
-|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Cross Reference | Use Cases: Searching for Events                                                                                                                                                          |
-| Preconditions   | User has interacted with some search results                                                                                                                                             |
-| Postconditions  | User is taken to a event description page <br/> Back End stores the userInformation for future reference so that when the User searches something else, we can recommend a similar event |
+| Operation       | dataCollection(userData : Event)                                                     |
+|-----------------|--------------------------------------------------------------------------------------|
+| Cross Reference | Use Cases: Searching for Events                                                      |
+| Preconditions   | User has interacted with some search results                                         |
+| Postconditions  | The event id of the event the user interacted with was stored in the user's history. |
 
 ## Contract CO5: Log in to System
 | Operation       | login(username : String, password : String)                                                     |
@@ -42,7 +42,7 @@
 |-----------------|----------------------------------------------------------|
 | Cross Reference | Use Cases: Logging In, Creating an Account               |
 | Preconditions   | The users unhashed password was provided to the back end |
-| Postconditions  | The password now hashed                                  |
+| Postconditions  | The password was hashed and returned by the method       |
 
 ## Contract C07: Check Payment Info
 | Operation       | checkPayment(paymentInfo: PaymentInfo) : boolean                                     |
@@ -87,23 +87,22 @@
 | Postconditions  | A new user is added to the database                                              |
 
 ## Contract C013: Check Demand
-| Operation | checkDemand(id : int) |
-|---|---|
-| Cross Reference | Abuse case: purchasing all or most of a tickets stock |
-| Preconditions | Ticket must be purchasable |
-|Post conditions | The ticket is checked if its a high seller or if its brand new and if it is the user is unable to purchase requested amount. If neither is true the requested amount is deemed fine to purchase and the user is not aware that the procedure even occurred |
+| Operation       | checkDemand(id : int)                                                                                                                                                                                                                                      |
+|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Cross Reference | Abuse case: purchasing all or most of a tickets stock                                                                                                                                                                                                      |
+| Preconditions   | Ticket must be purchasable                                                                                                                                                                                                                                 |
+| Post conditions | The ticket is checked if its a high seller or if its brand new and if it is the user is unable to purchase requested amount. If neither is true the requested amount is deemed fine to purchase and the user is not aware that the procedure even occurred |
 
 ## Contract C014: Confirm Purchase
-| Operation | confirmPurchase(id) |
-|---|---|
-| Cross Reference | Misuse Case- Accidental Purchase of a Ticket |
-| Preconditions | User must have already selected to purchase a ticket for some event |
+| Operation       | confirmPurchase(id : int)                                                                                                                                                        |
+|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Cross Reference | Misuse Case- Accidental Purchase of a Ticket                                                                                                                                     |
+| Preconditions   | User must have already selected to purchase a ticket for some event                                                                                                              |
 | Post-Conditions | A confirmation option is sent to the UI of the user. The user selects whether or not they confirm the purchase of their ticket. If Yes: purchase(id). Else: cancel purchase(id). | 
 
 ## Contract CO15: Cancel Purchase
-| Operation | cancelPurchase(id) |
-|---|---|
-| Cross Reference | Misuse Case- Accidental Purchase of a Ticket |
-| Preconditions | User must have already selected to purchase a ticket for some event |
+| Operation       | cancelPurchase(id : int)                                                                                          |
+|-----------------|-------------------------------------------------------------------------------------------------------------------|
+| Cross Reference | Misuse Case- Accidental Purchase of a Ticket                                                                      |
+| Preconditions   | User must have already selected to purchase a ticket for some event                                               |
 | Post-Conditions | A confirmation option is sent to the UI of the user. The user selects no. The purchase of the ticket is canceled. |
-
