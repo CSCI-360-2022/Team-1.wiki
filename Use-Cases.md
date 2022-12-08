@@ -1,18 +1,21 @@
-Search For Events
-Scope: Secure Ticketing System
+# Search For Events
+## Scope
+Secure Ticketing System
 
-Level: User goal
+## Level
+User goal
 
-Primary Actor: Customer interested in the purchase of tickets
+## Primary Actor
+Customer interested in the purchase of tickets
 
-Stakeholders and Interests:
-Customers
+## Stakeholders and Interests
+### Customers:
 Wants to be able to find the specific events that they are interested in attending in the future in order to purchase tickets.
 
-Event organizers
+### Event organizers:
 They are invested in the amount of sales that the tickets achieve and so wish for customers to easily find their events and for this process to be accurate, fast and reliable.
 
-Event contributors
+### Event contributors:
 Similar to event organizers, event contributors are invested in how well the tickets for the event sell. This means they also wish for the search process to be as fast, accurate and reliable as possible.
 
 Company
