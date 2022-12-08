@@ -1,1 +1,1 @@
-![image](https://github.com/CSCI-360-2022/Team-1/blob/Brooke'sBranch/TP%20D5/Class%20Diagram%20rev%202.png?raw=true)
+![Class Diagrams](https://github.com/CSCI-360-2022/Team-1/blob/main/FinalProjectSubmission/Diagrams/Class%20Diagrams.drawio-2.png?raw=true)
