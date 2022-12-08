@@ -126,185 +126,175 @@ Only once the purchase of a ticket has been made.
 ## Open Issues:
 What to do when the database update option fails? Which system do we use to ensure there are sufficient funds?
 
-Logging In
-Scope: Secure Ticketing System
+# Logging In
+## Scope: 
+Secure Ticketing System
 
-Level: User goal
+## Level:
+User goal
 
-Primary Actor: Customer Interested in the Purchase of Tickets
+## Primary Actor:
+Customer Interested in the Purchase of Tickets
 
-Stakeholders and Interests:
-Customers
+## Stakeholders and Interests:
+### Customers:
 Users must be authenticated and authorized in order to be able to access the system so that they can purchase and search for tickets.
 
-Event Organizers
+### Event Organizers:
 In order to list and sell tickets on the system, Event Organizers must have an account and log in prior to taking any actions surrounding the listing of an event.
 
-Event Contributors
+### Event Contributors:
 Similar to event organizers, event contributors are invested in how well the tickets for the event sell. This means they also must need to log in and hold an authorized account with the system.
 
-Company
+### Company:
 The company is invested in having as little friction (but maximum safety) on the log-in process as possible so that potential customers can login quickly and securely to make the purchase of tickets extremely efficient.
 
-Preconditions: User is connected to the internet and has access to a search engine.
+## Preconditions:
+User is connected to the internet and has access to a search engine.
 
-Success Guarantee: The user is able to login securely and quickly.
+## Success Guarantee:
+The user is able to login securely and quickly.
 
-Main Success Scenario:
-The user enters our website name
-The user selects the option to login
-The user is prompted to enter their username and password
-The system cross references the username to see if that is the correct password associated with the account
-The user is then logged into the system and may search, purchase, or list event tickets.
+## Main Success Scenario:
+1. The user enters our website name
+2. The user selects the option to login
+3. The user is prompted to enter their username and password
+4. The system cross references the username to see if that is the correct password associated with the 5. account
+6. The user is then logged into the system and may search, purchase, or list event tickets.
 
-Extensions
+## Extensions:
 4a. If the username and password matchup, the user enters the system
 
 4b. If the username and password do not match, the user is notified that the username and/or password is incorrect and will then have the option to try again
 
-Special Requirements:
+## Special Requirements:
 Internet- allows connection between software, databases, user, and etc. to be established.
 A device that can access the internet
 A web browser on the device
 Proper error messages to be displayed if the user makes a mistake
 It is as simple as possible
 
-Technology and Data Variations List:
+## Technology and Data Variations List:
 2a. Each username must be unique
 
 2a. The password of each account must follow the specific password guidelines
 
-Frequency of Occurrence: Each time the user wishes to access the system from a recognized device or after logging out.
+## Frequency of Occurrence:
+Each time the user wishes to access the system from a recognized device or after logging out.
 
-Open Issues:
+## Open Issues:
 -Spelling Mistakes
 -Forgotten Passwords
 -Username creation
 
-Creating an Account
-Scope: Secure Ticketing System
+# Creating an Account
+## Scope: 
+Secure Ticketing System
 
-Level: User goal
+## Level:
+User goal
 
-Primary Actor: Customer Interested in the Purchase of Tickets
+## Primary Actor:
+Customer Interested in the Purchase of Tickets
 
-Stakeholders and Interests:
-Customers
+## Stakeholders and Interests:
+### Customers:
 Users must be authenticated and authorized in order to be able to access the system so that they can purchase and search for tickets.
 
-Event Organizers
+### Event Organizers:
 In order to list and sell tickets on the system, Event Organizers must have an account and log in prior to taking any actions surrounding the listing of an event.
 
-Event Contributors
+### Event Contributors:
 Similar to event organizers, event contributors are invested in how well the tickets for the event sell. This means they also must need to log in and hold an authorized account with the system.
 
-Company
+### Company:
 The company is invested in having as little friction (but maximum safety) on the log-in process as possible so that potential customers can login quickly and securely to make the purchase of tickets extremely efficient.
 
-Preconditions: User is connected to the internet and has access to a search engine.
+## Preconditions:
+User is connected to the internet and has access to a search engine.
 
-Success Guarantee: The user is able to login securely and quickly.
+## Success Guarantee:
+The user is able to login securely and quickly.
 
-Main Success Scenario:
-The user enters our website name
-The user selects the option to create an account
-The user is prompted to enter a username, password, and email address to be associated with the account
-The system checks to see if there already exists a user with the username provided
-The system checks the password to see if it is 15 characters and includes a lower case letter, upper case letter, number, and special character
-The new user is added to the user database
-The user is then logged into the system and may search, purchase, or list event tickets.
+## Main Success Scenario:
+1. The user enters our website name
+2. The user selects the option to create an account
+3. The user is prompted to enter a username, password, and email address to be associated with the account
+4. The system checks to see if there already exists a user with the username provided
+5. The system checks the password to see if it is 15 characters and includes a lower case letter, upper case letter, number, and special character
+6. The new user is added to the user database
+7. The user is then logged into the system and may search, purchase, or list event tickets.
 
-Extensions:
+## Extensions:
 4a. If there already exists a user with that username, the user is given an error message stating that the username is already taken
 
 5a. If the password doesn’t match the requirements, the user is given an error message stating that the password does not meet requirements
 
 
-Special Requirements:
+## Special Requirements:
 Internet- allows connection between software, databases, user, and etc. to be established.
 A device that can access the internet
 A web browser on the device
 Proper error messages to be displayed if the user makes a mistake
 It is as simple as possible
 
-Technology and Data Variations List:
+## Technology and Data Variations List:
 3a. Each username must be unique
 
 3b. The password of each account must follow the specific password guidelines
 
-Frequency of Occurrence: Once, when the user first uses the website
+## Frequency of Occurrence:
+Once, when the user first uses the website
 
-Open Issues:
+## Open Issues:
 Database access
  
  
  
  
-Abuse Case
-Buying all tickets for resale
+#Abuse Case
+#Buying all tickets for resale
 
-Scope: College of Charleston Ticketing System
+## Scope:
+College of Charleston Ticketing System
 
-Level: Misuse of core functionality
+## Level: 
+Misuse of core functionality
 
-Primary User: Scalper/ticket reseller
+## Primary User: 
+Scalper/ticket reseller
 
-Stakeholders: Potential customers who want tickets, investors , system maintainers
-Preconditions:
+## Stakeholders:
+Potential customers who want tickets, investors , system maintainers
+## Preconditions:
 Tickets for sale
 Tickets are limited
-Guarantee:
+## Guarantee:
 The abuser is able to purchase all or almost all available stock for a ticket before many other people have had an opportunity to
-Main Success Scenario:
+## Main Success Scenario:
 After attempting to purchase tickets in a large quantity, especially towards the beginning of the tickets availability, the abuser is blocked from going through with the transaction and is informed that they are only able to purchase a limited amount of tickets and thus the translation cannot proceed
-Extensions:
+## Extensions:
 The user is buying many tickets for a large group of people
-Special Requirements:
+## Special Requirements:
 Tickets have to be available, recently purchasable, and in demand
 
-Operation: startPurchase(eventId : int, model: Model) : String
-Cross Reference: Abuse case: purchasing all or most of a tickets stock
-Preconditions: Ticket must be purchasable
-Post conditions
-The ticket is checked if its a high seller or if its brand new and if it is the user is unable to purchase requested amount
-If neither is true the requested amount is deemed fine to purchase and the user is not aware that the procedure even occurred
-
-
-Misuse Case
-Accidental Purchase of a Ticket
-Scope
+# Misuse Case
+#Accidental Purchase of a Ticket
+## Scope:
 College of Charleston Secure Ticketing System Level: Misuse of a necessary function
 
-Primary Actor:
+## Primary Actor:
 Actual User of the Secure Ticketing System Stakeholder: The Account Owner
 
-Preconditions
+## Preconditions:
 The user has to be logged in
+
 The user has to clicked on (some) event’s details
-Success (Failure) Guarantee
+## Success (Failure) Guarantee:
 The user is searching through the offered events at the College of Charleston. Whether it is the event they were planning to purchase tickets for (but not ready to purchase them just yet), or a completely random event, the user misclicks/slips/or something of similar action and accidentally selects ‘Purchase’ for an event they were not prepared to purchase a ticket for.
 
-Main Success Scenario:
+## Main Success Scenario:
 The user comes to the point where they have clicked ‘Purchase’ on an event they were not meaning to purchase a ticket for. Thinking they have already purchased the ticket, the system luckily has implemented a purchase confirmation step before actual purchase of the ticket. So, instead of the ticket being automatically purchased (or even added to the cart if we get to that point), the system displays a message that says, “Are you sure you want to purchase a ticket for ________?” with the options yes or no. Now, the user can simply select ‘no’ and not have to worry about accidentally purchasing a ticket they did not want. Special Requirement: The option to purchase the ticket has to be present (So, there has to be remaining inventory for the accidental purchase to even think about occurring)
 
-Frequency of Occurrence
+## Frequency of Occurrence:
 Hopefully never.
-
-Operation: confirmPurchase(eventID: int, cardNumber: String, expDate: String, cvv: int, zipCode: int) : String
-Cross Reference:Misuse Case- Accidental Purchase of a Ticket
-
-Preconditions: User must have already selected to purchase a ticket for some event
-
-Post-Conditions:
-A confirmation option is sent to the UI of the user
-The user selects whether or not they confirm the purchase of their ticket ** If Yes: purchase(id) ** Else: cancelPurchase(eventId : int, model Model) : String
-
-Operation: cancelPurchase(eventId : int, model Model) : String
-Cross Reference: Misuse Case- Accidental Purchase of a Ticket
-
-Preconditions: User must have already selected to purchase a ticket for some event
-
-Post-Conditions:
-A confirmation option is sent to the UI of the user
-The user selects no
-The purchase of the ticket is canceled.
