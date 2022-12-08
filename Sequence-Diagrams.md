@@ -1,8 +1,8 @@
 # Create User
-https://github.com/CSCI-360-2022/Team-1/blob/main/TP%20D6/createUSERSSDFinal.drawio.pdf
+![Create User](https://github.com/CSCI-360-2022/Team-1/blob/main/FinalProjectSubmission/Diagrams/CreateUserSSD.png?raw=true)
 # Log In
-https://github.com/CSCI-360-2022/Team-1/blob/main/TP%20D6/LogInSSD.drawio.pdf
+![Login](https://github.com/CSCI-360-2022/Team-1/blob/main/FinalProjectSubmission/Diagrams/LoginSSD.png?raw=true)
 # Search for Event
-https://github.com/CSCI-360-2022/Team-1/blob/main/TP%20D6/SearchForEventSSD.drawio.pdf
+![Search](https://github.com/CSCI-360-2022/Team-1/blob/main/FinalProjectSubmission/Diagrams/SearchSSD.png?raw=true)
 # Purchase Ticket
-https://github.com/CSCI-360-2022/Team-1/blob/main/TP%20D6/SSD_ConfirmTicketPurchaseFINAL.drawio.pdf
+![Purchase](https://github.com/CSCI-360-2022/Team-1/blob/main/FinalProjectSubmission/Diagrams/PurchaseSSD.png?raw=true)
