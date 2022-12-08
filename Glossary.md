@@ -12,3 +12,4 @@
 | Seat Map                      | Graphical representation of the available seats at each particular event.                                                                   |        |                  |         |
 | Username                      | Identification used by the user to access the online ticketing system                                                                       |        |                  |         |
 | Friction                      | How much effort and/or decisions a user has to put into making an online purchase                                                                         |        |                  |         |
+| Service                      | Name of a class that deals with our databases                                                                         |        |                  |         |
